@@ -7,3 +7,5 @@ scikit-learn
 nltk
 transformers
 jupyter
+gensim
+scipy
