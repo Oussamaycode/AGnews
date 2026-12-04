@@ -9,3 +9,4 @@ transformers
 jupyter
 gensim
 scipy
+tensorflow
